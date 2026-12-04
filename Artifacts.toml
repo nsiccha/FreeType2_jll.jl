@@ -1,160 +1,25 @@
 [[FreeType2]]
 arch = "aarch64"
-git-tree-sha1 = "010b15c5ddca09d93c77870474543b09a9203194"
+git-tree-sha1 = "2b4b9ff45fd7d597831a5fd382a76e433410c753"
 os = "macos"
 
     [[FreeType2.download]]
-    sha256 = "58fb4fbd0b39a38b9883d685dd5ef0554a1d28214b43c47713e26d31300aeed1"
-    url = "https://github.com/JuliaBinaryWrappers/FreeType2_jll.jl/releases/download/FreeType2-v2.15.0+0/FreeType2.v2.15.0.aarch64-apple-darwin.tar.gz"
+    sha256 = "3b8486216ec0aa51aadcba78ed68b7a4d7b1613521ea1e5b28a3020c1f194411"
+    url = "https://github.com/nsiccha/FreeType2_jll.jl/releases/download/dogfood-FreeType2-v2.15.1/FreeType2.v2.15.1.aarch64-apple-darwin.tar.gz"
 [[FreeType2]]
-arch = "aarch64"
-git-tree-sha1 = "3d5055bb8aadb98d3bb69a1754db334dde5671f7"
+arch = "x86_64"
+git-tree-sha1 = "e1d18a292a750279118a306a2f22f0c61a17c8e2"
 libc = "glibc"
 os = "linux"
 
     [[FreeType2.download]]
-    sha256 = "b68a785757b94ea29f0c175030264a61792c97cf44954107d74b3a7a735b0ed0"
-    url = "https://github.com/JuliaBinaryWrappers/FreeType2_jll.jl/releases/download/FreeType2-v2.15.0+0/FreeType2.v2.15.0.aarch64-linux-gnu.tar.gz"
+    sha256 = "c0f766de4d3a25a6f6da4a76748ceea70df8e05b535488b2ff6d6931c6003fd4"
+    url = "https://github.com/nsiccha/FreeType2_jll.jl/releases/download/dogfood-FreeType2-v2.15.1/FreeType2.v2.15.1.x86_64-linux-gnu.tar.gz"
 [[FreeType2]]
-arch = "aarch64"
-git-tree-sha1 = "d7cb375a683e9232a78e0cfdaf3e7619760e85ac"
-libc = "musl"
-os = "linux"
-
-    [[FreeType2.download]]
-    sha256 = "89bb1cd90e769a3b2d366a682149badc0003338ad6bdf53b6b8c0347af610c61"
-    url = "https://github.com/JuliaBinaryWrappers/FreeType2_jll.jl/releases/download/FreeType2-v2.15.0+0/FreeType2.v2.15.0.aarch64-linux-musl.tar.gz"
-[[FreeType2]]
-arch = "aarch64"
-git-tree-sha1 = "eeac8c66a7be2927479baea68de5ad2c043c4b99"
-os = "freebsd"
-
-    [[FreeType2.download]]
-    sha256 = "3b3c45e66c419887476e3ce8d7ffae34a457e6bb0f45926e2c02266d2d12cc2e"
-    url = "https://github.com/JuliaBinaryWrappers/FreeType2_jll.jl/releases/download/FreeType2-v2.15.0+0/FreeType2.v2.15.0.aarch64-unknown-freebsd.tar.gz"
-[[FreeType2]]
-arch = "armv6l"
-call_abi = "eabihf"
-git-tree-sha1 = "f927f372b80f20aec0c948eba8fb41ad9484e88f"
-libc = "glibc"
-os = "linux"
-
-    [[FreeType2.download]]
-    sha256 = "6782c4976b664d675abee4b37d726d387388715daedc8afd0952a0dc96546f17"
-    url = "https://github.com/JuliaBinaryWrappers/FreeType2_jll.jl/releases/download/FreeType2-v2.15.0+0/FreeType2.v2.15.0.armv6l-linux-gnueabihf.tar.gz"
-[[FreeType2]]
-arch = "armv6l"
-call_abi = "eabihf"
-git-tree-sha1 = "51daf6ea8008e7130d27b2986d5f83ffdfd44724"
-libc = "musl"
-os = "linux"
-
-    [[FreeType2.download]]
-    sha256 = "247a398484ff7ba472b0c0dc74bfa5f31f97590f527e1487cf85822249d13b58"
-    url = "https://github.com/JuliaBinaryWrappers/FreeType2_jll.jl/releases/download/FreeType2-v2.15.0+0/FreeType2.v2.15.0.armv6l-linux-musleabihf.tar.gz"
-[[FreeType2]]
-arch = "armv7l"
-call_abi = "eabihf"
-git-tree-sha1 = "ad616dc4f53e1cd4ca4787b5bae9560337ff16b6"
-libc = "glibc"
-os = "linux"
-
-    [[FreeType2.download]]
-    sha256 = "6986c532b3a9dfc9eb780024820faa7e1258b9b05c4d9ea1d4c9f4d1addb5ab5"
-    url = "https://github.com/JuliaBinaryWrappers/FreeType2_jll.jl/releases/download/FreeType2-v2.15.0+0/FreeType2.v2.15.0.armv7l-linux-gnueabihf.tar.gz"
-[[FreeType2]]
-arch = "armv7l"
-call_abi = "eabihf"
-git-tree-sha1 = "6ea1f9720361e78af34996dab0f03d63dbe75e83"
-libc = "musl"
-os = "linux"
-
-    [[FreeType2.download]]
-    sha256 = "8cabf71312fa0585b2be465620148cbc07268aadcf6d565f0b19ed65317bbaa6"
-    url = "https://github.com/JuliaBinaryWrappers/FreeType2_jll.jl/releases/download/FreeType2-v2.15.0+0/FreeType2.v2.15.0.armv7l-linux-musleabihf.tar.gz"
-[[FreeType2]]
-arch = "i686"
-git-tree-sha1 = "c34b02cf38a68b761907d0d6f166542cd7b86bc8"
-libc = "glibc"
-os = "linux"
-
-    [[FreeType2.download]]
-    sha256 = "87fdc4997980f83c56778a5d9e6cbf0378a50ac848b52dff062feb60230cbb28"
-    url = "https://github.com/JuliaBinaryWrappers/FreeType2_jll.jl/releases/download/FreeType2-v2.15.0+0/FreeType2.v2.15.0.i686-linux-gnu.tar.gz"
-[[FreeType2]]
-arch = "i686"
-git-tree-sha1 = "80b714fdfee20efde2bf823c2d0e0fff33fd473e"
-libc = "musl"
-os = "linux"
-
-    [[FreeType2.download]]
-    sha256 = "9cfe10809939a73c500da86d30de469d4ad97f4f3692ab3730734a49e68d1489"
-    url = "https://github.com/JuliaBinaryWrappers/FreeType2_jll.jl/releases/download/FreeType2-v2.15.0+0/FreeType2.v2.15.0.i686-linux-musl.tar.gz"
-[[FreeType2]]
-arch = "i686"
-git-tree-sha1 = "0b3dad748ccd24b0a8268690c0326947149f0da8"
+arch = "x86_64"
+git-tree-sha1 = "4110c4cec797d95c99b8191f72b9dac236809b75"
 os = "windows"
 
     [[FreeType2.download]]
-    sha256 = "243a0de685297569a113d1055b1b234bc164222c8d072097bca7cf26b89f32d4"
-    url = "https://github.com/JuliaBinaryWrappers/FreeType2_jll.jl/releases/download/FreeType2-v2.15.0+0/FreeType2.v2.15.0.i686-w64-mingw32.tar.gz"
-[[FreeType2]]
-arch = "powerpc64le"
-git-tree-sha1 = "2ff20ea400c90b1a6d4dd53591b31e92a9a3ad36"
-libc = "glibc"
-os = "linux"
-
-    [[FreeType2.download]]
-    sha256 = "35e637c02b746c9997909e8d9d1da47c96fef25df24455bdc433aba77e022da8"
-    url = "https://github.com/JuliaBinaryWrappers/FreeType2_jll.jl/releases/download/FreeType2-v2.15.0+0/FreeType2.v2.15.0.powerpc64le-linux-gnu.tar.gz"
-[[FreeType2]]
-arch = "riscv64"
-git-tree-sha1 = "78336483dac7ca08e38f6cb3a20ea52a0392c7c5"
-libc = "glibc"
-os = "linux"
-
-    [[FreeType2.download]]
-    sha256 = "2562b6646561ddadd3575ddaa31859270e8a615287ad536aebc820c4d07d2104"
-    url = "https://github.com/JuliaBinaryWrappers/FreeType2_jll.jl/releases/download/FreeType2-v2.15.0+0/FreeType2.v2.15.0.riscv64-linux-gnu.tar.gz"
-[[FreeType2]]
-arch = "x86_64"
-git-tree-sha1 = "80881a6fdcc0420ecc7200b33e7c2578d12704aa"
-os = "macos"
-
-    [[FreeType2.download]]
-    sha256 = "8e8fc4fe3c689fca158e0f9d2531812e8846bb622665d45d8d9a682b0fa2dfd8"
-    url = "https://github.com/JuliaBinaryWrappers/FreeType2_jll.jl/releases/download/FreeType2-v2.15.0+0/FreeType2.v2.15.0.x86_64-apple-darwin.tar.gz"
-[[FreeType2]]
-arch = "x86_64"
-git-tree-sha1 = "e805226b0174b555447f4032ab90cd473d527a27"
-libc = "glibc"
-os = "linux"
-
-    [[FreeType2.download]]
-    sha256 = "54d36ab2264a5a1899d8817dfaf86a2b21d5ea6cee7c5678125fba68ef62450b"
-    url = "https://github.com/JuliaBinaryWrappers/FreeType2_jll.jl/releases/download/FreeType2-v2.15.0+0/FreeType2.v2.15.0.x86_64-linux-gnu.tar.gz"
-[[FreeType2]]
-arch = "x86_64"
-git-tree-sha1 = "081acf42a2b72e419b7053cc073e50a0b12f6982"
-libc = "musl"
-os = "linux"
-
-    [[FreeType2.download]]
-    sha256 = "5e8af24a77e87a2b8def64fe802716cc373ad95dccac59c8ab2c2d88a5d74182"
-    url = "https://github.com/JuliaBinaryWrappers/FreeType2_jll.jl/releases/download/FreeType2-v2.15.0+0/FreeType2.v2.15.0.x86_64-linux-musl.tar.gz"
-[[FreeType2]]
-arch = "x86_64"
-git-tree-sha1 = "67b6e8d0927c2b15bcbd597cac76001a7472370b"
-os = "freebsd"
-
-    [[FreeType2.download]]
-    sha256 = "af6b46354757da8e427ec0e28fa9f764a5552a6650c94dbae9e447008880db60"
-    url = "https://github.com/JuliaBinaryWrappers/FreeType2_jll.jl/releases/download/FreeType2-v2.15.0+0/FreeType2.v2.15.0.x86_64-unknown-freebsd.tar.gz"
-[[FreeType2]]
-arch = "x86_64"
-git-tree-sha1 = "925aeab47d849d0e234e570de617b54219ec9148"
-os = "windows"
-
-    [[FreeType2.download]]
-    sha256 = "77bfed17035250ba5feb84f2ad6dae6f7e2fa72fe52cd8bbd2623fc5d8579305"
-    url = "https://github.com/JuliaBinaryWrappers/FreeType2_jll.jl/releases/download/FreeType2-v2.15.0+0/FreeType2.v2.15.0.x86_64-w64-mingw32.tar.gz"
+    sha256 = "1dca1d6eecd1a7c535d9595ce994d1494ae84f7aed2bd7f3e95b752f9c912750"
+    url = "https://github.com/nsiccha/FreeType2_jll.jl/releases/download/dogfood-FreeType2-v2.15.1/FreeType2.v2.15.1.x86_64-w64-mingw32.tar.gz"
