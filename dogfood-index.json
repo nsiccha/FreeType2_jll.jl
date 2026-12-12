@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "prepared_at": "2026-12-12T21:39:34Z",
+  "line": {
+    "repo": "nsiccha/FreeType2_jll.jl",
+    "ref": "dogfood",
+    "sha": "6831da17e11952d61f7a31db9782cced919e14ff"
+  },
+  "upstream": {
+    "repo": "JuliaBinaryWrappers/FreeType2_jll.jl",
+    "ref": "main",
+    "sha": "61f9e9c3d9ce036cd32911dc60730a52919f55d7"
+  },
+  "problems": [
+    {
+      "id": "native",
+      "title": "Correct FreeType glyph transforms",
+      "summary": "FreeType 2.15 needs corrected glyph transforms that preserve bounded anisotropic scaling. The fork supplies 2.15.1+0 for three platforms. General lists 2.15.0+0.",
+      "role": "fix",
+      "upstream_refs": [],
+      "draft": null,
+      "fix": {
+        "originals": [
+          "6831da17e11952d61f7a31db9782cced919e14ff"
+        ],
+        "commits": []
+      },
+      "depends_on": [
+        "nsiccha/Yggdrasil#freetype2"
+      ],
+      "requires": [],
+      "validation": [
+        {
+          "base": "6831da17e11952d61f7a31db9782cced919e14ff",
+          "tests": [
+            "Pkg.precompile with strict=true",
+            "Load FreeType2_jll",
+            "Compare package tree with Manifest"
+          ],
+          "result": "passed",
+          "detail": "FreeType2_jll 2.15.1+0 loaded from the exact pinned tree on Linux x86_64. This check allows cache reuse. Tested with a patched Julia 1.10.12 build.",
+          "julia": "1.10.12"
+        },
+        {
+          "base": "6831da17e11952d61f7a31db9782cced919e14ff",
+          "tests": [
+            "Pkg.precompile with strict=true",
+            "Load FreeType2_jll",
+            "Compare package tree with Manifest"
+          ],
+          "result": "passed",
+          "detail": "FreeType2_jll 2.15.1+0 loaded from the exact pinned tree on Linux x86_64. This check allows cache reuse. Repeated in the second graphics project. Tested with a patched Julia 1.10.12 build.",
+          "julia": "1.10.12"
+        }
+      ]
+    }
+  ]
+}
